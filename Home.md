@@ -9,7 +9,7 @@ Along with my friend who made the art and animations, I made this project over t
 
 ![JettIcon](https://user-images.githubusercontent.com/43621165/213066417-86e90e7c-06a0-4857-8a75-c985000937c7.png)
 
-https://user-images.githubusercontent.com/43621165/213066434-6465ab6f-afbe-4d7b-90a7-eb9859c90da3.mp4
+![JettDash](https://user-images.githubusercontent.com/43621165/213066949-c84b1f9d-cede-4714-b576-01584bfa4e7c.gif)
 
 ![JettUpdraft](https://user-images.githubusercontent.com/43621165/213066503-3256945a-7cbf-49ef-8698-789de43e545d.gif)
 
