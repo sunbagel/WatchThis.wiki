@@ -3,7 +3,8 @@ WatchThis! is a fun Chrome Extension that inserts an "assistant" into your brows
 
 Along with my friend who made the art and animations, I made this project over the course of a little more than a day at the Hackapalooza hackathon, winning the "Funniest Hack" award. We unfortunately didn't implement all the features we wanted, but I hope to get back on this project someday and finish it.
 
-
+Here's a video showcasing Jett breaking the Google logo:
+[video](https://drive.google.com/file/d/1QfhcZITe-6UrUcLpXGMsHBpBt3flzOHE/view?usp=sharing)
 
 ### Some lovely art for you all to see:
 
